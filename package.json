@@ -59,7 +59,7 @@
     "oxfmt": "^0.74.0",
     "oxlint": "^1.89.0",
     "oxlint-tsgolint": "^7.0.2005",
-    "vite": "^8.3.5",
+    "vite": "^8.3.7",
     "vite-plugin-checker": "^0.9.3",
     "vite-plugin-ruby": "^5.2.6"
   },
