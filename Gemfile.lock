@@ -238,7 +238,7 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     netrc (0.11.0)
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.8)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -300,7 +300,7 @@ GEM
     prometheus-client (5.0.0)
       base64
     public_suffix (7.1.0)
-    puma (8.2.0)
+    puma (8.2.1)
       nio4r (~> 2.0)
     raabro (1.5.0)
     racc (1.8.1)
@@ -535,7 +535,7 @@ DEPENDENCIES
   prettier (~> 4.0)
   prettier_print
   prometheus-client (~> 5.0)
-  puma (~> 8.2.0)
+  puma (~> 8.2.1)
   rails (~> 8.1.4)
   rails_semantic_logger
   rake-progressbar
